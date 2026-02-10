@@ -2,6 +2,7 @@ CC?=gcc
 EXE?=geo
 SRC_DIR?=./src
 OBJ_DIR?=./obj
+LIBRARIES?=-lcurl -lcjson
 .PHONY: all clean
 
 SRC:=$(wildcard $(SRC_DIR)/*.c)
